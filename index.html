@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh TW">
+<head>
+    <meta charset="UTF 8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivan & Yvette's Busan Trip</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #8D7B68;
+            --secondary-color: #C8B6A6;
+            --accent-color: #A4907C;
+            --bg-color: #F8F5F1;
+            --text-color: #4A4A4A;
+            --light-bg: #FFFFFF;
+        }
+        body { 
+            font-family: 'Noto Sans TC', sans-serif; 
+            line-height: 1.7; 
+            color: var(--text-color); 
+            background-color: var(--bg-color); 
+            margin: 0; 
+            padding: 20px; 
+        }
+        .container { 
+            max-width: 600px; 
+            margin: auto; 
+            background: var(--light-bg); 
+            padding: 30px 20px; 
+            border-radius: 16px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); 
+        }
+        h1 { 
+            text-align: center; 
+            color: var(--primary-color); 
+            font-family: 'Noto Serif TC', serif; 
+            font-size: 1.6em; 
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+        h2 { 
+            color: var(--primary-color); 
+            border-bottom: 1px solid var(--secondary-color); 
+            padding-bottom: 8px; 
+            margin-top: 40px; 
+            font-family: 'Noto Serif TC', serif;
+            font-size: 1.3em; 
+        }
+        h3 { 
+            color: var(--accent-color); 
+            font-size: 1.1em; 
+            margin-bottom: 15px; 
+            margin-top: 25px; 
+            display: flex;
+            align-items: center;
+        }
+        h3 i { margin-right: 8px; }
+        .timeline {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 20px;
+            border-left: 2px solid var(--secondary-color);
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 20px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -25px;
+            top: 6px;
+            width: 10px;
+            height: 10px;
+            background-color: var(--light-bg);
+            border: 2px solid var(--primary-color);
+            border-radius: 50%;
+        }
+        .time { 
+            font-weight: 600; 
+            color: var(--primary-color); 
+            display: block;
+            margin-bottom: 4px;
+            font-size: 0.95em;
+        }
+        .content { 
+            background: #FAFAFA;
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-size: 0.95em;
+        }
+        .budget-box { 
+            background: #FDFBF7; 
+            border: 1px solid var(--secondary-color); 
+            padding: 25px 20px; 
+            border-radius: 12px; 
+            margin-top: 40px; 
+        }
+        .budget-box h2 { 
+            border-bottom: none; 
+            margin-top: 0; 
+            text-align: center;
+        }
+        .budget-item { 
+            display: flex; 
+            justify-content: space-between; 
+            margin-bottom: 15px; 
+            border-bottom: 1px dashed var(--secondary-color); 
+            padding-bottom: 8px; 
+            font-size: 0.95em;
+        }
+        .highlight { font-weight: 600; color: var(--primary-color); }
+        .tip { 
+            display: block;
+            font-size: 0.85em; 
+            color: #7A7A7A; 
+            margin-top: 6px; 
+            background: #F0EBE6;
+            padding: 6px 10px;
+            border-radius: 4px;
+        }
+        .total-budget {
+            text-align: right; 
+            margin-top: 20px; 
+            color: #8D7B68;
+            font-size: 1.2em;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1><i class="fas fa-plane"></i> Ivan & Yvette's Busan Trip</h1>
+
+    <h2><i class="far fa-calendar-check"></i> Day 1 (3/10) ｜ 抵達釜山、無敵海景汗蒸幕與廣安夜景</h2>
+    
+    <h3><i class="fas fa-car"></i> 凌晨：前往機場</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">00:30 至 00:50</span>
+            <div class="content">從中壢自行開車出發。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">01:15 前</span>
+            <div class="content">抵達桃園機場第二航廈 (起飛前 2 小時)。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">03:45</span>
+            <div class="content">搭乘 BX798 航班起飛。</div>
+        </div>
+    </div>
+
+    <h3><i class="fas fa-hot-tub"></i> 上午：抵達與 Spa Land 補眠</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">06:55</span>
+            <div class="content">抵達釜山金海機場。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">07:30</span>
+            <div class="content">機場便利商店 (CU 或 7 11) 購買 Tmoney 空卡，用韓元現金儲值 (建議每人先儲值 20,000 KRW，約台幣434元)。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">08:00</span>
+            <div class="content">搭乘大眾運輸前往 Spa Land。
+                <span class="tip"><i class="fas fa-subway"></i> 路線：機場搭「金海輕軌」至「沙上站」，轉乘「地鐵 2 號線」至「Centum City 站」，出站即達新世界百貨。<br>交通費：約 2,200 KRW (約 48 TWD)。
+
+</span>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">09:00</span>
+            <div class="content">抵達 Spa Land 寄存行李，洗浴補眠。
+                <span class="tip"><i class="fas fa-ticket-alt"></i> 門票預算：單人約 20,000 至 23,000 KRW (約台幣434至500元)。<br><i class="fas fa-exclamation-circle"></i> 搓澡提醒：單人費用約 30,000 KRW (約台幣650元)，必須支付韓元現金給現場人員。</span>
+            </div>
+        </div>
+    </div>
+
+    <h3><i class="fas fa-store"></i> 下午：Airbnb 入住與文創商場</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">13:00</span>
+            <div class="content">離開汗蒸幕，步行至海雲台主街吃「密陽血腸豬肉湯飯」暖胃 (預算雙人約 20,000 KRW，約台幣434元)。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">14:30</span>
+            <div class="content">搭乘地鐵 2 號線從「海雲台站」前往「廣安站」。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">15:00</span>
+            <div class="content">Airbnb 辦理入住 (地址：水營區民樂水邊路 17 巷 56)。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">15:30</span>
+            <div class="content">逛樓下 Millac The Market。可買特色小吃並找拍貼機合照留念。</div>
+        </div>
+    </div>
+
+    <h3><i class="fas fa-moon"></i> 夜晚：廣安大橋夜景與生魚片</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">17:30</span>
+            <div class="content">沿著廣安里海灘散步，欣賞廣安大橋日落與夜景。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">18:30</span>
+            <div class="content">晚餐：民樂水邊公園周邊吃生魚片，或挑選附近的韓式燒肉。
+                <span class="tip"><i class="fas fa-wallet"></i> 預算 (雙人)：50,000 至 80,000 KRW (約 1,090 至 1,744 TWD)。</span>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">20:30</span>
+            <div class="content">挑選一間能直視廣安大橋的餐酒館小酌，享受正妹陪伴時光。
+                <span class="tip"><i class="fas fa-wallet"></i> 預算 (雙人)：40,000 至 60,000 KRW (約 872 至 1,308 TWD)。</span>
+            </div>
+        </div>
+    </div>
+
+    <h2><i class="far fa-calendar-check"></i> Day 2 (3/11) ｜ 海岸之約：醬蟹、天空膠囊列車與生章魚</h2>
+
+    <h3><i class="fas fa-coffee"></i> 上午：悠閒早午餐與海景</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">10:30</span>
+            <div class="content">睡到自然醒，在廣安里周邊挑選海景咖啡廳 (如：Cha sun chaek 茶善策) 吃甜點喝咖啡。
+                <span class="tip"><i class="fas fa-wallet"></i> 預算 (雙人)：約 25,000 KRW (約 545 TWD)。</span>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">12:00</span>
+            <div class="content">從廣安里搭乘地鐵 2 號線前往「中洞站」，步行前往海雲台尾浦。</div>
+        </div>
+    </div>
+
+    <h3><i class="fas fa-train"></i> 下午：生醃醬蟹與青沙浦探索</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">12:30</span>
+            <div class="content">午餐：尾浦家海雲台總店 (招牌生醃醬蟹套餐)。
+                <span class="tip"><i class="fas fa-mobile-alt"></i> 重要提醒：務必提前下載 Catch Table App 遠端抽號碼牌，避免現場久候卡死行程。<br><i class="fas fa-wallet"></i> 預算 (雙人)：70,000 至 76,000 KRW (約 1,526 至 1,656 TWD)。</span>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">14:00</span>
+            <div class="content">搭乘天空膠囊 (Sky Capsule) 前往青沙浦 (已取得票券)。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">14:30</span>
+            <div class="content">抵達青沙浦。步行前往「青沙浦墊腳石展望台」走透明玻璃天空步道拍照。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">15:30</span>
+            <div class="content">在青沙浦知名網美咖啡廳休息看海。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">16:30</span>
+            <div class="content">沿著海岸步道漫步走回海雲台，享受美景並偷摸邱小寶的咖稱以達成隱藏成就。</div>
+        </div>
+    </div>
+
+    <h3><i class="fas fa-fish"></i> 夜晚：生猛海鮮與 The Bay 101</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">18:00</span>
+            <div class="content">晚餐：海雲台傳統市場 (必吃生章魚與海鮮鍋)。
+                <span class="tip"><i class="fas fa-wallet"></i> 預算 (雙人)：60,000 至 80,000 KRW (約 1,308 至 1,744 TWD)。</span>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">20:00</span>
+            <div class="content">前往 The Bay 101 拍攝著名的摩天大樓水中倒影夜景，幫某邱姓美女拍美照。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">21:00</span>
+            <div class="content">搭乘地鐵 2 號線返回廣安里休息。</div>
+        </div>
+    </div>
+
+    <h2><i class="far fa-calendar-check"></i> Day 3 (3/12) ｜ 精緻大公主：貝果、田浦咖啡街與西面醫美</h2>
+
+    <h3><i class="fas fa-bagel"></i> 上午：廣安里早午餐</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">09:30</span>
+            <div class="content">All Sunday 貝果 (地址：28 Gwangan ro 61beon gil, Suyeong gu)，享受廣安里海景第一排。
+                <span class="tip"><i class="fas fa-wallet"></i> 預算 (雙人)：約 30,000 KRW (約 654 TWD)。</span>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">11:00</span>
+            <div class="content">退房。帶著行李搭乘地鐵 2 號線從「廣安站」前往「西面站」。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">11:40</span>
+            <div class="content">寄放行李。直接前往西面站的「人工行李寄放處」，或事先詢問醫美診所是否可暫放，避免置物櫃客滿產生焦慮。</div>
+        </div>
+    </div>
+
+    <h3><i class="fas fa-camera"></i> 下午：田浦拍照與西面醫美</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">12:00</span>
+            <div class="content">前往「田浦咖啡街」逛街拍照。趁醫美前狀態最佳時多拍美照，這裡充滿文青小店非常適合某INFJ。</div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">13:00</span>
+            <div class="content">西面商圈午餐 (推薦機張手工刀切麵或老奶奶湯飯)。
+                <span class="tip"><i class="fas fa-wallet"></i> 預算 (雙人)：約 20,000 KRW (約 436 TWD)。</span>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">14:30</span>
+            <div class="content">小公主 的醫美行程 (預估 2 至 3 小時，地點：西面商圈)。
+                <span class="tip"><i class="fas fa-passport"></i> 提醒：務必攜帶護照原件辦理退稅。</span>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">17:00</span>
+            <div class="content">醫美結束後，因臉部可能微紅腫，直接前往 Olive Young 西面旗艦店做最後藥妝採買，結束後領取行李。</div>
+        </div>
+    </div>
+
+    <h3><i class="fas fa-plane-departure"></i> 傍晚：準備返程</h3>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="time">18:30</span>
+            <div class="content">從「西面站」搭乘地鐵 2 號線至「沙上站」，轉乘「金海輕軌」前往機場。
+                <span class="tip"><i class="fas fa-clock"></i> 交通時間：約 45 分鐘。<br><i class="fas fa-coins"></i> 單趟交通費：約 2,200 KRW (約 48 TWD)。</span>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <span class="time">19:30 前</span>
+            <div class="content">抵達機場，領取登機證、辦理退稅與逛免稅店 (回程班機 22:10)。</div>
+        </div>
+    </div>
+
+    <div class="budget-box">
+        <h2><i class="fas fa-calculator"></i> 雙人共同開銷預算總覽</h2>
+        
+        <div class="budget-item">
+            <span><i class="fas fa-bus"></i> 交通 (Tmoney 儲值)</span>
+            <span class="highlight">40,000 KRW (約 872 TWD)</span>
+        </div>
+        <div class="budget-item">
+            <span><i class="fas fa-spa"></i> Day 1 汗蒸幕 (門票與現金搓澡)</span>
+            <span class="highlight">約 106,000 KRW (約 2,304 TWD)</span>
+        </div>
+        <div class="budget-item">
+            <span><i class="fas fa-utensils"></i> Day 1 餐飲小酌</span>
+            <span class="highlight">約 160,000 KRW (約 3,488 TWD)</span>
+        </div>
+        <div class="budget-item">
+            <span><i class="fas fa-glass-cheers"></i> Day 2 餐飲小酌</span>
+            <span class="highlight">約 201,000 KRW (約 4,381 TWD)</span>
+        </div>
+        <div class="budget-item">
+            <span><i class="fas fa-coffee"></i> Day 3 餐飲</span>
+            <span class="highlight">約 50,000 KRW (約 1,090 TWD)</span>
+        </div>
+        
+        <div class="total-budget">預估基本總花費：約 557,000 KRW (約 12,095 TWD)</div>
+        <p style="font-size: 0.8em; color: #999; text-align: right; margin-top: 10px;">(註：不含機票、住宿、天空膠囊列車票券、醫美及個人購物開銷。匯率以 1 TWD 約等於 45 KRW 估算)</p>
+    </div>
+
+</div>
+
+</body>
+</html>
